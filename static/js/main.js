@@ -52,7 +52,7 @@ const sectionObserver = new IntersectionObserver(entries => {
 sections.forEach(s => sectionObserver.observe(s));
 
 // ---------- Reveal-on-scroll animation ----------
-const revealEls = document.querySelectorAll('.card, .case, .stat, .timeline li, .extra-item, .about');
+const revealEls = document.querySelectorAll('.card, .case, .stat, .timeline > li, .extra-item, .about');
 revealEls.forEach(el => el.classList.add('reveal'));
 
 const revealObserver = new IntersectionObserver(entries => {

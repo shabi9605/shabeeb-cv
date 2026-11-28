@@ -234,9 +234,9 @@ section { padding: 96px 0; scroll-margin-top: var(--nav-h); }
   content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px;
   width: 2px; background: var(--border);
 }
-.timeline li { position: relative; padding-bottom: 36px; }
-.timeline li:last-child { padding-bottom: 0; }
-.timeline li::before {
+.timeline > li { position: relative; padding-bottom: 36px; }
+.timeline > li:last-child { padding-bottom: 0; }
+.timeline > li::before {
   content: ""; position: absolute; left: -32px; top: 6px;
   width: 16px; height: 16px; border-radius: 50%;
   background: #fff; border: 3px solid var(--accent);
@@ -245,6 +245,16 @@ section { padding: 96px 0; scroll-margin-top: var(--nav-h); }
 .timeline h3 { font-size: 1.15rem; color: var(--primary); margin: 2px 0; }
 .tl-org { font-size: .9rem; color: var(--muted); font-style: italic; margin-bottom: 6px; }
 .timeline p:last-child { color: var(--muted); }
+.duties { margin-top: 10px; max-width: 820px; }
+.duties li {
+  position: relative; padding-left: 20px; margin-bottom: 8px;
+  color: var(--muted); font-size: .97rem;
+}
+.duties li::before {
+  content: ""; position: absolute; left: 2px; top: .65em;
+  width: 7px; height: 7px; border-radius: 50%; background: var(--accent);
+}
+.duties strong { color: var(--primary); }
 .award {
   display: inline-block; font-size: .75rem; font-weight: 600;
   background: #fef3c7; color: #92400e; padding: 2px 10px; border-radius: 999px;
